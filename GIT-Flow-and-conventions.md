@@ -13,8 +13,7 @@ ex. ISSUE-7: added review fixes
 ## Branch naming conventions:
 
 Convention for branch name: feature/{ISSUE-Number}-{your-description}
-ex. issue/ISSUE-1-add-new-controller
-    fix/ISSUE-1-fix-controller
+ex. feature/ISSUE-1-add-new-controller | fix/ISSUE-1-fix-controller
 
 ## The naming convention for PRs:
 
