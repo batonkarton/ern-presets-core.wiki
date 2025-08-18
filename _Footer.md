@@ -1,0 +1,1 @@
+- [GIT Flow and conventions](https://github.com/batonkarton/ern-presets-core/wiki/GIT-Flow-and-conventions)
